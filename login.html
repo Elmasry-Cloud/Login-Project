@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+    <title>Sign In</title>
+</head>
+<body>
+    <main>
+        <div class="container d-flex justify-content-center">
+            <div class="box w-50 p-5 my-5">
+                <h1 class="head text-center mb-3">
+                    sign in
+                </h1>
+                <div class="form-floating mb-3">
+                    <input type="email" class="form-control bg-transparent text-white" id="emailInput" required placeholder="name@example.com">
+                    <small class="alert alert-danger p-1 d-none my-2">invalid email</small>
+                    <label class="text-white" for="emailInput">Email address</label>
+                </div>
+                <div class="form-floating">
+                    <input type="password" class="form-control bg-transparent text-white" id="passwordInput" required placeholder="Password">
+                    <small class="alert alert-danger p-1 d-none my-2">must be 8 cha & one leater at least
+                    </small>
+                    <label class="text-white" for="passwordInput">Password</label>
+                </div>
+                <div id="signIn" class="btn btn-success w-100 my-3">sign in</div>
+                <p class="text-white">don't have an account <a id="signin" href="register.html" class="text-decoration-none d-inline fw-bold fs-6">signup</a>
+                </p>
+                <small id="message" class="text-danger fs-6 d-none">"Please fill all fields"</small>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="js/login.js"></script>
+</body>
+</html>
